@@ -1,0 +1,16 @@
+{
+  "name": "log-watcher",
+  "version": "1.0.0",
+  "description": "Simple log watching solution with real-time streaming",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "keywords": ["log", "tail", "sse", "real-time"],
+  "author": "",
+  "license": "MIT"
+}
